@@ -1,0 +1,1 @@
+UPDATE public.companies SET lr_prefix = 'IDR' WHERE id = '4cbb79a4-520a-497b-929e-6102ae25a95f';

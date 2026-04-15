@@ -1,0 +1,1 @@
+ALTER TABLE public.lrs ADD COLUMN vehicle_number text DEFAULT NULL;

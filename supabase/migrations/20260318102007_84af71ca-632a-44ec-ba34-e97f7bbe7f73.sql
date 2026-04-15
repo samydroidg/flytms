@@ -1,0 +1,1 @@
+UPDATE public.companies SET lr_prefix = 'SEY' WHERE id = '9dbec764-2669-44a6-91c9-853c96f707aa';

@@ -1,0 +1,1 @@
+ALTER TABLE public.tat_master ADD COLUMN kms_slab text, ADD COLUMN qty_slab text;
